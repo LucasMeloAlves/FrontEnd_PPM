@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Le Monde — Actualités et Infos en France et dans le monde</title>
+    <meta content="Clone del layout della home di lemonde.fr — esercitazione HTML5 per il corso PPM 2025/2026."
+          name="description"/>
+    <meta content="#ffffff" name="theme-color"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&amp;family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&amp;display=swap"
+          rel="stylesheet"/>
+    <link href="css/bootstrap.min.css" rel="stylesheet"/>
+    <link href="css/variables.css" rel="stylesheet"/>
+    <link href="css/base.css" rel="stylesheet"/>
+    <link href="css/layout.css" rel="stylesheet"/>
+    <link href="css/components.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+<!-- HEADER -->
+<header class="site-header">
+    <div class="header-top">
+        <div class="container header-top__inner">
+            <button aria-expanded="false" aria-label="Menu" class="header-menu-btn" type="button">☰</button>
+            <div class="header-top__side header-top__side--left">
+                <a aria-label="Il giornale" class="header-icon-link" href="#">📄
+                    <span>Il giornale</span>
+                </a>
+                <a aria-label="Fibre" class="header-icon-link" href="#">⋮
+                    <span>Fibre</span>
+                </a>
+            </div>
+            <a aria-label="Accueil Le Monde" class="header-logo" href="#">
+                <span class="logo-wordmark logo-wordmark--header">Le Monde</span>
+            </a>
+            <div class="header-top__side header-top__side--right">
+                <a aria-current="true" class="lang-link is-active" href="#">FR</a>
+                <span aria-hidden="true" class="lang-sep">|</span>
+                <a class="lang-link" href="#">IN</a>
+                <a class="header-cta" href="#">Iscriviti</a>
+                <button aria-label="Mon compte" class="header-icon-btn" type="button">👤
+                </button>
+            </div>
+        </div>
+    </div>
+</header>
+<!-- NAV -->
+<div class="header-nav-wrap">
+    <div class="container header-nav__inner">
+        <a aria-label="Accueil Le Monde" class="header-logo-mini" href="#">
+            <span aria-hidden="true" class="logo-monogram">M</span>
+        </a>
+        <a class="nav-video-btn" href="#">▶ <span>Video</span></a>
+        <button aria-controls="header-live-panel" aria-expanded="false" aria-label="Apri ultime notizie"
+                class="nav-live-btn" type="button">⟳ <span>Continuamente</span></button>
+        <button aria-controls="main-nav" aria-expanded="false" aria-label="Menu" class="nav-menu-btn" type="button">☰
+            <span>Menu</span></button>
+        <button aria-label="Cerca" class="nav-search-btn" type="button">⌕</button>
+        <nav aria-label="Navigation principale" class="header-nav" id="main-nav">
+            <ul class="header-nav__list">
+                <li class="is-secondary"><a href="#">Medio Oriente</a></li>
+                <li class="is-secondary"><a href="#">Ucraina</a></li>
+                <li><a href="#">Internazionale</a></li>
+                <li><a href="#">Pianeta</a></li>
+                <li><a href="#">Politica</a></li>
+                <li><a href="#">Azienda</a></li>
+                <li><a href="#">Economia</a></li>
+                <li><a href="#">Idee</a></li>
+                <li><a href="#">Cultura</a></li>
+                <li><a href="#">Il gusto del mondo</a></li>
+                <li><a href="#">Scienza</a></li>
+                <li><a href="#">Sport</a></li>
+                <li><a href="#">Pixel</a></li>
+            </ul>
+        </nav>
+        <a class="header-cta header-cta--nav" href="#">Iscriviti</a>
+    </div>
+</div>
+<!-- LIVE BAR -->
+<div class="header-live" id="header-live-panel">
+    <div class="container header-live__inner">
+        <button aria-label="Chiudi" class="header-live__close" type="button">Chiudi ✕</button>
+        <ul class="header-live__list">
+            <li>
+                <time class="header-live__time" datetime="2026-04-22T15:20">15:20</time>
+                <div class="header-live__content">
+                    <p class="header-live__title"><a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit
+                        sed</a></p>
+                </div>
+            </li>
+            <li>
+                <time class="header-live__time" datetime="2026-04-22T15:17">15:17</time>
+                <div class="header-live__content">
+                    <p class="header-live__tag header-live__tag--live">● LIVE EN COURS</p>
+                    <p class="header-live__title"><a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit
+                        sed</a></p>
+                </div>
+            </li>
+            <li>
+                <time class="header-live__time" datetime="2026-04-22T15:02">15:02</time>
+                <div class="header-live__content">
+                    <p class="header-live__tag header-live__tag--alerte">ALERTE</p>
+                    <p class="header-live__title"><a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit
+                        sed</a></p>
+                </div>
+            </li>
+            <li>
+                <time class="header-live__time" datetime="2026-04-22T14:38">14:38</time>
+                <div class="header-live__content">
+                    <p class="header-live__tag header-live__tag--live">● LIVE EN COURS</p>
+                    <p class="header-live__title"><a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit
+                        sed</a></p>
+                </div>
+            </li>
+            <li>
+                <time class="header-live__time" datetime="2026-04-22T14:27">14:27</time>
+                <div class="header-live__content">
+                    <p class="header-live__title"><a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit
+                        sed</a></p>
+                </div>
+            </li>
+        </ul>
+        <a class="live-more-btn" href="#">Voir plus d'articles ⊕</a>
+    </div>
+</div>
+<!-- MAIN -->
+<main class="container" id="main">
+<h1 class="visually-hidden">Le Monde — Actualités et Infos en France et dans le monde</h1>
+    <!-- Hero -->
+    <section aria-labelledby="hero-live-heading" class="hero-live row gx-5">
+        <h2 class="visually-hidden" id="hero-live-heading">In primo piano</h2>
+        <div class="hero-live__main col-12 col-lg-8">
+            <article class="lead-live">
+                <header class="lead-live__head">
+                    <h3 class="lead-live__title"><span class="lead-live__tag">LIVE</span><a href="#">Lorem ipsum dolor
+                        sit amet consectetur adipiscing elit sed do eiusmod tempor</a></h3>
+                </header>
+                <div class="lead-live__body">
+                    <ol class="lead-live__updates">
+                        <li>
+                            <time datetime="2026-04-28T10:55">10:55</time>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+                        </li>
+                        <li>
+                            <time datetime="2026-04-28T09:53">09:53</time>
+                            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                                nulla pariatur. Excepteur sint occaecat cupidatat non proident.</p>
+                        </li>
+                    </ol>
+                    <figure class="lead-live__figure"><img alt="Immagine principale dell'articolo in diretta"
+                                                           loading="eager"
+                                                           src="https://placehold.co/800x600/888/fff?text=Foto"/>
+                    </figure>
+                </div>
+            </article>
+            <div class="lead-mini-row">
+                <article class="mini-card">
+                    <a class="mini-card__link" href="#">
+                        <div class="mini-card__body">
+                            <span aria-hidden="true" class="mini-card__brand"></span>
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing</h3>
+                        </div>
+                    </a>
+                </article>
+                <article class="mini-card">
+                    <a class="mini-card__link" href="#">
+                        <div class="mini-card__body">
+                            <span aria-hidden="true" class="mini-card__brand"></span>
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing</h3>
+                        </div>
+                    </a>
+                </article>
+            </div>
+            <section aria-label="Articoli in evidenza" class="articles-list">
+                <article class="article-row article-row--large">
+                    <div class="article-row__text">
+                        <h3><span aria-hidden="true" class="subscriber-badge"></span><a href="#">Lorem ipsum dolor sit
+                            amet consectetur adipiscing elit sed do</a></h3>
+                    </div>
+                    <figure class="article-row__figure"><img alt=""
+                                                             src="https://placehold.co/640x420/888/fff?text=Foto"/>
+                    </figure>
+                </article>
+                <article class="article-row article-row--large">
+                    <div class="article-row__text">
+                        <h3><span aria-hidden="true" class="subscriber-badge"></span><a href="#">Lorem ipsum dolor sit
+                            amet consectetur adipiscing elit sed do</a></h3>
+                    </div>
+                    <figure class="article-row__figure"><img alt=""
+                                                             src="https://placehold.co/640x420/888/fff?text=Foto"/>
+                    </figure>
+                </article>
+                <div class="article-row--pair">
+                    <article class="article-row article-row--small">
+                        <div class="article-row__text">
+                            <h3><span aria-hidden="true" class="subscriber-badge"></span><a href="#">Lorem ipsum dolor
+                                sit amet consectetur adipiscing elit sed do</a></h3>
+                        </div>
+                        <figure class="article-row__figure"><img alt=""
+                                                                 src="https://placehold.co/300x200/888/fff?text=Foto"/>
+                        </figure>
+                    </article>
+                    <article class="article-row article-row--small">
+                        <div class="article-row__text">
+                            <h3><span aria-hidden="true" class="subscriber-badge"></span><a href="#">Lorem ipsum dolor
+                                sit amet consectetur adipiscing elit sed do</a></h3>
+                        </div>
+                        <figure class="article-row__figure"><img alt=""
+                                                                 src="https://placehold.co/300x200/888/fff?text=Foto"/>
+                        </figure>
+                    </article>
+                </div>
+                <div class="article-row--pair">
+                    <article class="article-row article-row--small">
+                        <div class="article-row__text">
+                            <h3><span aria-hidden="true" class="subscriber-badge"></span><a href="#">Lorem ipsum dolor
+                                sit amet consectetur adipiscing elit sed do</a></h3>
+                        </div>
+                        <figure class="article-row__figure"><img alt=""
+                                                                 src="https://placehold.co/300x200/888/fff?text=Foto"/>
+                        </figure>
+                    </article>
+                    <article class="article-row article-row--small">
+                        <div class="article-row__text">
+                            <h3><span aria-hidden="true" class="subscriber-badge"></span><a href="#">Lorem ipsum dolor
+                                sit amet consectetur adipiscing elit sed do</a></h3>
+                        </div>
+                        <figure class="article-row__figure"><img alt=""
+                                                                 src="https://placehold.co/300x200/888/fff?text=Foto"/>
+                        </figure>
+                    </article>
+                </div>
+            </section>
+        </div>
+        <aside class="hero-live__side col-12 col-lg-4">
+            <article class="side-feature">
+                <a class="side-feature__link" href="#">
+                    <figure class="side-feature__fig"><img alt="" src="https://placehold.co/640x400/888/fff?text=Foto"/>
+                    </figure>
+                    <div class="side-feature__body">
+                        <span aria-hidden="true" class="mini-card__brand"></span>
+                        <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                    </div>
+                </a>
+            </article>
+            <div class="service-promo">
+                <p class="service-promo__brand"><a href="#">Service Le Monde</a></p>
+                <h3 class="service-promo__title">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                <p class="service-promo__text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do.</p>
+                <a class="service-promo__link" href="#">Scopri →</a>
+            </div>
+        </aside>
+    </section>
+    <!-- Selezione della redazione -->
+    <section aria-labelledby="selezione-top-heading" class="topic selezione-top">
+        <header class="topic__header">
+            <h2 id="selezione-top-heading">Selezione della redazione</h2>
+        </header>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+            <article class="col card card--feature">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/640x400/888/fff?text=Foto"/></figure>
+                    <div>
+                        <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet
+                            consectetur adipiscing elit sed do</h3>
+                    </div>
+                </a>
+            </article>
+            <article class="col card card--feature">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/640x400/888/fff?text=Foto"/></figure>
+                    <div>
+                        <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet
+                            consectetur adipiscing elit sed do</h3>
+                    </div>
+                </a>
+            </article>
+            <article class="col card card--feature">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/640x400/888/fff?text=Foto"/></figure>
+                    <div>
+                        <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet
+                            consectetur adipiscing elit sed do</h3>
+                    </div>
+                </a>
+            </article>
+        </div>
+    </section>
+    <!-- Idee e tribune -->
+    <section aria-labelledby="idee-top-heading" class="topic idee-section">
+        <header class="topic__header">
+            <h2 id="idee-top-heading">Idee e tribune</h2>
+        </header>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+            <article class="col card card--tribune">
+                <a class="card__link" href="#">
+                    <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet consectetur
+                        adipiscing elit sed do</h3>
+                </a>
+                <div class="card-author">
+                    <img alt="" class="card-author__photo" src="https://placehold.co/40x40/888/fff?text=Foto"/>
+                    <div>
+                        <p class="card-author__name">Lorem Ipsum</p>
+                        <p class="card-author__role">Lorem ipsum</p>
+                    </div>
+                </div>
+            </article>
+            <article class="col card card--tribune">
+                <a class="card__link" href="#">
+                    <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet consectetur
+                        adipiscing elit sed do</h3>
+                </a>
+                <div class="card-author">
+                    <img alt="" class="card-author__photo" src="https://placehold.co/40x40/888/fff?text=Foto"/>
+                    <div>
+                        <p class="card-author__name">Lorem Ipsum</p>
+                    </div>
+                </div>
+            </article>
+            <article class="col card card--tribune">
+                <a class="card__link" href="#">
+                    <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet consectetur
+                        adipiscing elit sed do</h3>
+                </a>
+                <div class="card-author">
+                    <img alt="" class="card-author__photo" src="https://placehold.co/40x40/888/fff?text=Foto"/>
+                    <div>
+                        <p class="card-author__name">Lorem Ipsum</p>
+                        <p class="card-author__role">Lorem ipsum</p>
+                    </div>
+                </div>
+            </article>
+            <article class="col card card--tribune">
+                <a class="card__link" href="#">
+                    <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet consectetur
+                        adipiscing elit sed do</h3>
+                </a>
+                <div class="card-author">
+                    <img alt="" class="card-author__photo" src="https://placehold.co/40x40/888/fff?text=Foto"/>
+                    <div>
+                        <p class="card-author__name">Lorem Ipsum</p>
+                        <p class="card-author__role">Lorem ipsum</p>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div class="idee-bottom">
+            <article>
+                <a href="#">
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article>
+                <a href="#">
+                    <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet consectetur
+                        adipiscing elit sed do</h3>
+                </a>
+            </article>
+        </div>
+    </section>
+    <!-- Scoprire -->
+    <section aria-labelledby="scoprire-heading" class="topic scoprire-section">
+        <header class="topic__header">
+            <h2 id="scoprire-heading">Scoprire</h2>
+        </header>
+        <div class="scoprire-featured">
+            <figure class="scoprire-featured__fig">
+                <img alt="Foto principale" src="https://placehold.co/600x400/888/fff?text=Foto"/>
+            </figure>
+            <div class="scoprire-featured__text">
+                <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet consectetur
+                    adipiscing elit sed do</h3>
+            </div>
+        </div>
+        <div class="row row-cols-1 row-cols-sm-2 g-4">
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure>
+                        <img alt="" src="https://placehold.co/480x320/888/fff?text=Foto"/>
+                    </figure>
+                    <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet consectetur
+                        adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure>
+                        <img alt="" src="https://placehold.co/480x320/888/fff?text=Foto"/>
+                    </figure>
+                    <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet consectetur
+                        adipiscing elit sed do</h3>
+                </a>
+            </article>
+        </div>
+    </section>
+    <!-- Critica -->
+    <section aria-labelledby="critica-heading" class="topic critica-section">
+        <header class="topic__header">
+            <h2 id="critica-heading">Critiche</h2>
+        </header>
+        <nav aria-label="Categorie critiche" class="critica-subnav">
+            <ul class="critica-subnav__list">
+                <li><a class="critica-subnav__pill critica-subnav__pill--active" href="#">Cinema</a></li>
+                <li><a class="critica-subnav__pill" href="#">Il Mondo a tavola</a></li>
+                <li><a class="critica-subnav__pill" href="#">Musica</a></li>
+                <li><a class="critica-subnav__pill" href="#">Teatro</a></li>
+                <li><a class="critica-subnav__pill" href="#">Arti visive</a></li>
+                <li><a class="critica-subnav__pill" href="#">Libri</a></li>
+                <li><a class="critica-subnav__pill" href="#">Videogiochi</a></li>
+                <li><a class="critica-subnav__pill" href="#">Serie TV</a></li>
+                <li><a class="critica-subnav__pill" href="#">Da vedere o ascoltare</a></li>
+            </ul>
+        </nav>
+        <div class="critica-grid">
+            <article class="card critica-card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/300x200/888/fff?text=Foto"/></figure>
+                    <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet consectetur
+                        adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="card critica-card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/300x200/888/fff?text=Foto"/></figure>
+                    <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet consectetur
+                        adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="card critica-card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/300x200/888/fff?text=Foto"/></figure>
+                    <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet consectetur
+                        adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="card critica-card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/300x200/888/fff?text=Foto"/></figure>
+                    <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet consectetur
+                        adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="card critica-card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/300x200/888/fff?text=Foto"/></figure>
+                    <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet consectetur
+                        adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="card critica-card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/300x200/888/fff?text=Foto"/></figure>
+                    <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet consectetur
+                        adipiscing elit sed do</h3>
+                </a>
+            </article>
+        </div>
+    </section>
+    <!-- I più letti -->
+    <section aria-labelledby="piuletti-heading" class="topic most-read">
+        <header class="topic__header">
+            <h2 id="piuletti-heading">I più letti</h2>
+        </header>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+            <ol class="col most-read__list" start="1">
+                <li><a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit</a></li>
+                <li><a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit</a></li>
+                <li><a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit</a></li>
+            </ol>
+            <ol class="col most-read__list" start="4">
+                <li><a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit</a></li>
+                <li><a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit</a></li>
+                <li><a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit</a></li>
+            </ol>
+            <ol class="col most-read__list" start="7">
+                <li><a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit</a></li>
+                <li><a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit</a></li>
+                <li><a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit</a></li>
+            </ol>
+        </div>
+    </section>
+    <!-- Medio Oriente -->
+    <section aria-labelledby="medio-heading" class="topic topic--split topic--medio">
+        <header class="topic__header topic__header--with-subnav">
+            <h2 id="medio-heading">Guerra in Medio Oriente</h2>
+            <nav aria-label="Sotto-temi Medio Oriente" class="topic__subnav">
+                <a href="#">In diretta</a>
+                <a href="#">Il Libano</a>
+                <a href="#">Lo stretto di Hormuz</a>
+            </nav>
+        </header>
+        <div class="row g-4 align-items-start">
+            <article class="col-12 col-lg-7 card card--feature">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/900x560/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </a>
+            </article>
+            <ul class="col-12 col-lg-5 topic__list">
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <!-- Trump -->
+    <section aria-labelledby="trump-heading" class="topic topic--split topic--medio">
+        <header class="topic__header topic__header--with-subnav">
+            <h2 id="trump-heading">Donald Trump</h2>
+        </header>
+        <div class="row g-4 align-items-start">
+            <article class="col-12 col-lg-7 card card--feature">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/900x560/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </a>
+            </article>
+            <ul class="col-12 col-lg-5 topic__list">
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <!-- Ucraina -->
+    <section aria-labelledby="ucraina-heading" class="topic topic--split topic--medio">
+        <header class="topic__header topic__header--with-subnav">
+            <h2 id="ucraina-heading">Guerra in Ucraina</h2>
+            <nav aria-label="Sotto-temi Ucraina" class="topic__subnav">
+                <a href="#">In diretta</a>
+                <a href="#">Sul campo</a>
+                <a href="#">Diplomazia</a>
+            </nav>
+        </header>
+        <div class="row g-4 align-items-start">
+            <article class="col-12 col-lg-7 card card--feature">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/900x560/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </a>
+            </article>
+            <ul class="col-12 col-lg-5 topic__list">
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <!-- Partner -->
+    <section aria-labelledby="partner-heading" class="topic partner-section">
+        <header class="topic__header">
+            <h2 id="partner-heading">Partner</h2>
+        </header>
+        <div class="partner-grid">
+            <div class="partner-col">
+                <p class="partner-col__label">Lorem ipsum <span class="partner-col__brand">con Le Monde</span></p>
+                <ul class="partner-list">
+                    <li><a href="#">Lorem ipsum dolor sit amet</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet</a></li>
+                </ul>
+                <a class="partner-more" href="#">Tutte le guide →</a>
+            </div>
+            <div class="partner-promo">
+                <div class="partner-promo__logo">Le Monde | <span class="partner-promo__logo-sub">Lorem Ipsum</span>
+                </div>
+                <p class="partner-promo__title">Lorem ipsum dolor sit amet consectetur adipiscing</p>
+                <p class="partner-promo__sub">Lorem ipsum dolor sit.</p>
+                <a class="partner-promo__btn" href="#">Lorem ipsum</a>
+            </div>
+            <div class="partner-col">
+                <p class="partner-col__label">Lorem ipsum <span class="partner-col__brand">con Gymglish</span></p>
+                <ul class="partner-list">
+                    <li><a href="#">Lorem ipsum dolor sit amet</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet</a></li>
+                </ul>
+                <a class="partner-more" href="#">Tutti i corsi →</a>
+            </div>
+        </div>
+    </section>
+    <!-- Video -->
+    <section aria-labelledby="video-heading" class="topic">
+        <header class="topic__header">
+            <h2 id="video-heading">Video</h2>
+            <a class="topic__more" href="#">Tutti i video →</a>
+        </header>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+            <article class="col card card--video">
+                <a class="card__link" href="#">
+                    <figure><img alt="Video 1" src="https://placehold.co/600x340/888/fff?text=Video"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="col card card--video">
+                <a class="card__link" href="#">
+                    <figure><img alt="Video 2" src="https://placehold.co/600x340/888/fff?text=Video"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="col card card--video">
+                <a class="card__link" href="#">
+                    <figure><img alt="Video 3" src="https://placehold.co/600x340/888/fff?text=Video"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+        </div>
+    </section>
+    <!-- Internazionale -->
+    <section aria-labelledby="intl-heading" class="topic topic--split topic--medio">
+        <header class="topic__header">
+            <h2 id="intl-heading">Internazionale</h2>
+        </header>
+        <div class="row g-4 align-items-start">
+            <article class="col-12 col-lg-7 card card--feature">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/900x560/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </a>
+            </article>
+            <ul class="col-12 col-lg-5 topic__list">
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <!-- Africa -->
+    <section aria-labelledby="africa-heading" class="topic africa-section">
+        <header class="topic__header">
+            <h2 id="africa-heading">Le Monde <span class="africa-label">Africa</span></h2>
+        </header>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+        </div>
+    </section>
+    <!-- Pianeta -->
+    <section aria-labelledby="pianeta-heading" class="topic topic--split topic--medio">
+        <header class="topic__header topic__header--with-subnav">
+            <h2 id="pianeta-heading">Pianeta</h2>
+        </header>
+        <div class="row g-4 align-items-start">
+            <article class="col-12 col-lg-7 card card--feature">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/900x560/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </a>
+            </article>
+            <ul class="col-12 col-lg-5 topic__list">
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <!-- Politica -->
+    <section aria-labelledby="poli-heading" class="topic topic--split topic--medio">
+        <header class="topic__header">
+            <h2 id="poli-heading">Politica</h2>
+        </header>
+        <div class="row g-4 align-items-start">
+            <article class="col-12 col-lg-7 card card--feature">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/900x560/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </a>
+            </article>
+            <ul class="col-12 col-lg-5 topic__list">
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section aria-labelledby="societa-heading" class="topic topic--split topic--medio">
+        <header class="topic__header">
+            <h2 id="societa-heading">Società</h2>
+        </header>
+        <div class="row g-4 align-items-start">
+            <article class="col-12 col-lg-7 card card--feature">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/900x560/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </a>
+            </article>
+            <ul class="col-12 col-lg-5 topic__list">
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section aria-labelledby="dec-heading" class="topic decoders">
+        <header class="topic__header">
+            <h2 id="dec-heading">I Decodificatori</h2>
+            <a class="topic__more" href="#">Tutte le analisi →</a>
+        </header>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+        </div>
+    </section>
+    <!-- Economia -->
+    <section aria-labelledby="eco-heading" class="topic topic--split topic--medio">
+        <header class="topic__header">
+            <h2 id="eco-heading">Economia</h2>
+        </header>
+        <div class="row g-4 align-items-start">
+            <article class="col-12 col-lg-7 card card--feature">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/900x560/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </a>
+            </article>
+            <ul class="col-12 col-lg-5 topic__list">
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <a href="#">
+                            <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                        </a>
+                    </article>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section aria-labelledby="lavoro-heading" class="topic">
+        <header class="topic__header">
+            <h2 id="lavoro-heading">Lavoro</h2>
+        </header>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+        </div>
+    </section>
+    <section aria-labelledby="pixel-heading" class="topic">
+        <header class="topic__header">
+            <h2 id="pixel-heading">Pixel</h2>
+        </header>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="col card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+        </div>
+        <section aria-labelledby="ia-heading" class="topic">
+            <header class="topic__header">
+                <h2 id="ia-heading">Intelligenza Artificiale</h2>
+            </header>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+                <article class="col card">
+                    <a class="card__link" href="#">
+                        <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                        <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet
+                            consectetur adipiscing elit sed do</h3>
+                    </a>
+                </article>
+                <article class="col card">
+                    <a class="card__link" href="#">
+                        <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                        <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                    </a>
+                </article>
+                <article class="col card">
+                    <a class="card__link" href="#">
+                        <figure><img alt="" src="https://placehold.co/600x400/888/fff?text=Foto"/></figure>
+                        <h3><span aria-hidden="true" class="subscriber-badge"></span>Lorem ipsum dolor sit amet
+                            consectetur adipiscing elit sed do</h3>
+                    </a>
+                </article>
+            </div>
+        </section>
+    </section>
+    <!-- Guide d'acquisto -->
+    <section aria-labelledby="guide-heading" class="topic topic--split">
+        <header class="topic__header">
+            <h2 id="guide-heading">Guide d'acquisto</h2>
+        </header>
+        <div class="row g-4 align-items-start">
+            <article class="col-12 col-lg-4 card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/500x340/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <article class="col-12 col-lg-4 card">
+                <a class="card__link" href="#">
+                    <figure><img alt="" src="https://placehold.co/500x340/888/fff?text=Foto"/></figure>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h3>
+                </a>
+            </article>
+            <aside class="col-12 col-lg-4 side-list">
+                <h4><span>con Le Monde</span>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h4>
+                <ul>
+                    <li><a href="#">Lorem ipsum dolor sit amet consectetur</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet consectetur</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet consectetur</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet consectetur</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet consectetur</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet consectetur</a></li>
+                    <li><a href="#">Lorem ipsum dolor sit amet consectetur</a></li>
+                </ul>
+                <a class="side-list__more" href="#">Tutte le nostre guide →</a>
+            </aside>
+        </div>
+    </section>
+    <section aria-labelledby="lmguide-heading" class="commerce-band">
+        <header class="commerce-band__header">
+            <h2 class="commerce-band__title" id="lmguide-heading">
+                <em>Le Monde</em> Guide d'acquisto
+            </h2>
+            <a class="commerce-band__cta" href="#">Scopri</a>
+            <div aria-hidden="true" class="commerce-band__nav">
+                <button aria-label="Precedente" class="commerce-band__arrow" type="button">←</button>
+                <button aria-label="Successivo" class="commerce-band__arrow" type="button">→</button>
+            </div>
+        </header>
+        <div class="commerce-band__track">
+            <article class="commerce-card">
+                <img alt="" src="https://placehold.co/200x140/888/fff?text=Foto"/>
+                <div>
+                    <h3>Lorem ipsum dolor sit amet consectetur</h3>
+                    <p>Lorem ipsum dolor sit.</p>
+                </div>
+            </article>
+            <article class="commerce-card">
+                <img alt="" src="https://placehold.co/200x140/888/fff?text=Foto"/>
+                <div>
+                    <h3>Lorem ipsum dolor sit amet consectetur</h3>
+                    <p>Lorem ipsum dolor sit.</p>
+                </div>
+            </article>
+            <article class="commerce-card">
+                <img alt="" src="https://placehold.co/200x140/888/fff?text=Foto"/>
+                <div>
+                    <h3>Lorem ipsum dolor sit amet consectetur</h3>
+                    <p>Lorem ipsum dolor sit.</p>
+                </div>
+            </article>
+            <article class="commerce-card">
+                <img alt="" src="https://placehold.co/200x140/888/fff?text=Foto"/>
+                <div>
+                    <h3>Lorem ipsum dolor sit amet consectetur</h3>
+                    <p>Lorem ipsum dolor sit.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+</main>
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="footer-main">
+        <div class="container">
+            <nav aria-label="Pied de page" class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-xl-5 g-4">
+                <div class="col footer-col">
+                    <section class="footer-section">
+                        <h3>Services Le Monde</h3>
+                        <ul class="footer-list">
+                            <li><a href="#">Unes du Monde</a></li>
+                            <li><a href="#">Les ateliers du Monde</a></li>
+                            <li><a href="#">Culture générale</a></li>
+                            <li><a href="#">Mots croisés</a></li>
+                            <li><a href="#">Sudokus</a></li>
+                            <li><a href="#">Résultats des élections municipales 2026</a></li>
+                            <li><a href="#">Education</a></li>
+                            <li><a href="#">Gastronomie</a></li>
+                            <li><a href="#">Réutiliser nos contenus</a></li>
+                            <li><a href="#">Consulter les annonces légales</a></li>
+                            <li><a href="#">Le carnet du Monde</a></li>
+                        </ul>
+                    </section>
+                    <section class="footer-section">
+                        <h3>Guides d'achat Le Monde</h3>
+                        <ul class="footer-list">
+                            <li><a href="#">Les meilleurs robots pâtissiers</a></li>
+                            <li><a href="#">Les meilleurs robots aspirateurs laveurs</a></li>
+                            <li><a href="#">Jeux de société pour adultes</a></li>
+                            <li><a href="#">Le meilleur antivol pour vélo</a></li>
+                            <li><a href="#">Les meilleures friteuses sans huile</a></li>
+                            <li><a href="#">Les meilleures imprimantes laser</a></li>
+                        </ul>
+                    </section>
+                </div>
+                <div class="col footer-col">
+                    <section class="footer-section">
+                        <h3>Le Monde à l'international</h3>
+                        <ul class="footer-list">
+                            <li><a href="#">Le Monde in English</a></li>
+                            <li><a href="#">Algérie</a></li>
+                            <li><a href="#">Belgique</a></li>
+                            <li><a href="#">Canada</a></li>
+                            <li><a href="#">Côte d'Ivoire</a></li>
+                            <li><a href="#">Mali</a></li>
+                            <li><a href="#">Maroc</a></li>
+                            <li><a href="#">Sénégal</a></li>
+                            <li><a href="#">Suisse</a></li>
+                            <li><a href="#">Tunisie</a></li>
+                        </ul>
+                    </section>
+                    <section class="footer-section">
+                        <h3>Services partenaires</h3>
+                        <ul class="footer-list">
+                            <li><a href="#">Nos partenaires</a></li>
+                            <li><a href="#">Hits du moment</a></li>
+                            <li><a href="#">Mahjong solitaire gratuit</a></li>
+                            <li><a href="#">Jeux gratuits d'arcade</a></li>
+                            <li><a href="#">Bubble Shooter</a></li>
+                            <li><a href="#">Le Monde pour les hôtels</a></li>
+                            <li><a href="#">Apprendre une langue</a></li>
+                        </ul>
+                    </section>
+                </div>
+                <div class="col footer-col">
+                    <section class="footer-section">
+                        <h3>Sites du groupe</h3>
+                        <ul class="footer-list">
+                            <li><a href="#">Le Monde Evènements</a></li>
+                            <li><a href="#">Courrier International</a></li>
+                            <li><a href="#">Télérama</a></li>
+                            <li><a href="#">La Vie</a></li>
+                            <li><a href="#">Le HuffPost</a></li>
+                            <li><a href="#">Le Nouvel Obs</a></li>
+                            <li><a href="#">Le Monde diplomatique</a></li>
+                            <li><a href="#">La société des lecteurs du Monde</a></li>
+                            <li><a href="#">Talents</a></li>
+                            <li><a href="#">Source Sûre</a></li>
+                            <li><a href="#">Le Club de l'économie</a></li>
+                            <li><a href="#">M Publicité</a></li>
+                        </ul>
+                    </section>
+                </div>
+                <div class="col footer-col">
+                    <section class="footer-section">
+                        <h3>Newsletters du Monde</h3>
+                        <ul class="footer-list footer-list--icons">
+                            <li>
+                                <a href="#">
+                                    Recevoir les newsletters du Monde
+                                </a>
+                            </li>
+                        </ul>
+                    </section>
+                    <section class="footer-section">
+                        <h3>Applications mobiles</h3>
+                        <ul class="footer-list footer-list--icons">
+                            <li>
+                                <span aria-hidden="true" class="i i--brand">m</span>
+                                <a href="#">Sur iPhone</a>
+                                <span aria-hidden="true" class="sep">|</span>
+                                <a href="#">Sur Android</a>
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+                <div class="col footer-col">
+                    <section class="footer-section">
+                        <h3>Abonnement</h3>
+                        <ul class="footer-list footer-list--icons">
+                            <li>
+                                <a href="#">
+                                    Archives du Monde
+                                </a>
+                            </li>
+                            <li>
+                                <span aria-hidden="true" class="i i--brand">m</span>
+                                <a href="#">S'abonner / Se désabonner</a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    Se connecter
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    Consulter le Journal du jour
+                                </a>
+                            </li>
+                            <li class="no-icon"><a href="#">Événements abonnés</a></li>
+                            <li class="no-icon"><a href="#">Jeux-concours abonnés</a></li>
+                            <li class="no-icon"><a href="#">Contacter Le Monde</a></li>
+                        </ul>
+                    </section>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <div class="footer-legal">
+        <div class="container">
+            <h3 class="footer-legal__title">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+                aliquip ex ea commodo consequat</h3>
+            <ul aria-label="Liens légaux" class="legal-links">
+                <li><a href="#">Avviso legale</a></li>
+                <li><a href="#">Statuto del Gruppo</a></li>
+                <li><a href="#">politica sulla riservatezza</a></li>
+                <li><a href="#">Gestione dei cookie</a></li>
+                <li><a href="#">Termini e condizioni generali</a></li>
+                <li><a href="#">Aiuto (FAQ)</a></li>
+                <li><a href="#">La tua opinione sul sito</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-social">
+        <div class="container">
+            <h3 class="footer-social__title">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
+                dolore eu fugiat nulla pariatur</h3>
+            <ul aria-label="Réseaux sociaux" class="social-links">
+                <li>
+                    <a aria-label="Facebook" href="#">
+                        <span>Facebook</span>
+                    </a>
+                </li>
+                <li>
+                    <a aria-label="YouTube" href="#">
+                        <span>YouTube</span>
+                    </a>
+                </li>
+                <li>
+                    <a aria-label="Instagram" href="#">
+                        <span>Instagram</span>
+                    </a>
+                </li>
+                <li>
+                    <a aria-label="Snapchat" href="#">
+                        <span>Snapchat</span>
+                    </a>
+                </li>
+                <li>
+                    <a aria-label="TikTok" href="#">
+                        <span>TikTok</span>
+                    </a>
+                </li>
+                <li>
+                    <a aria-label="Feed RSS" href="#">
+                        <span>Feed RSS</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+<script defer="" src="js/main.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+/* Layout — solo regole non coperte da Bootstrap */
+
+/* Container: sovrascrive Bootstrap con il max-width Le Monde */
+.container {
+    max-width: var(--container-max);
+    padding-inline: var(--container-pad);
+}
+
+/* Spaziatura verticale fra sezioni */
+main > section,
+main > .hero-live {
+    margin-block: var(--sp-6);
+}
+
+@media (min-width: 768px) {
+    main > section,
+    main > .hero-live {
+        margin-block: var(--sp-7);
+    }
+}
+
+/* Margine laterale desktop*/
+@media (min-width: 1024px) {
+    main > section,
+    main > .hero-live {
+        padding-inline: 116px;
+    }
+}
+
+/* HERO LIVE — bordo superiore e padding */
+.hero-live {
+    padding-block-start: var(--sp-5);
+    border-top: 2px solid var(--color-line-strong);
+}
+
+/* TOPIC — separatore + header */
+.topic {
+    padding-block-start: var(--sp-5);
+    border-top: 1px solid var(--color-line);
+}
+
+.topic__header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--sp-4);
+    margin-block-end: var(--sp-5);
+    flex-wrap: wrap;
+}
+
+/* FOOTER */
+.site-footer {
+    margin-top: var(--sp-8);
+    background: var(--color-footer-bg);
+    color: var(--color-footer-text);
+}
+
+.footer-main { padding-block: var(--sp-7); }
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-6);
+}
+
+.footer-legal {
+    border-block-start: 1px solid var(--color-footer-line);
+    padding-block: var(--sp-5);
+}
+
+.footer-legal .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--sp-3);
+}
+
+.footer-social {
+    border-block-start: 1px solid var(--color-footer-line);
+    padding-block: var(--sp-6);
+}
+
+.footer-social .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--sp-4);
+}

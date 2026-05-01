@@ -1,0 +1,68 @@
+/* ==========================================================================
+   Design tokens — Le Monde clone
+   ========================================================================== */
+:root {
+    /* Colors */
+    --color-bg: #ffffff;
+    --color-surface: #f6f4ee; /* ivory background delle sezioni */
+    --color-text: #121212;
+    --color-muted: #595959;
+    --color-line: #dedede;
+    --color-line-strong: #111111;
+    --color-accent: #e2000f; /* rosso Le Monde */
+    --color-link: #0a0a0a;
+    --color-link-hover: var(--color-accent);
+    --color-live: #e2000f;
+
+    /* Footer (palette ardesia/blu scuro come Le Monde) */
+    --color-footer-bg: #1d2733;
+    --color-footer-text: #c9ccd1;
+    --color-footer-heading: #ffffff;
+    --color-footer-line: #2c3845;
+    --color-footer-muted: #9da4ad; /* 6.0:1 su footer-bg — passa WCAG AA */
+
+    /* Typography */
+    --font-serif: "Playfair Display", Georgia, "Times New Roman", Times, serif;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+
+    /* Type scale (clamp = fluid responsive) */
+    --fs-xs: 0.75rem;
+    --fs-sm: 0.875rem;
+    --fs-base: 1rem;
+    --fs-md: 1.125rem;
+    --fs-lg: clamp(1.15rem, 1.05rem + 0.5vw, 1.35rem);
+    --fs-xl: clamp(1.35rem, 1.15rem + 1vw, 1.75rem);
+    --fs-2xl: clamp(1.75rem, 1.3rem + 2vw, 2.5rem);
+
+    /* Spacing */
+    --sp-1: 0.25rem;
+    --sp-2: 0.5rem;
+    --sp-3: 0.75rem;
+    --sp-4: 1rem;
+    --sp-5: 1.5rem;
+    --sp-6: 2rem;
+    --sp-7: 3rem;
+    --sp-8: 4rem;
+
+    /* Layout */
+    --container-max: 1280px;
+    --container-pad: clamp(1rem, 2vw, 2rem);
+    --radius-sm: 2px;
+    --radius-md: 4px;
+
+    /* Shadow & effects */
+    --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.08);
+    --transition: 0.18s ease-out;
+
+    /* Header */
+    --color-header-bg: #000000;
+    --color-header-text: #ffffff;
+    --color-header-muted: #b8b8b8;
+    --color-header-line: #2a2a2a;
+    --color-cta-yellow: #fbbf24;
+    --color-cta-yellow-hover: #f59e0b;
+    --h-header-top: 86px;
+    --h-header-top-mobile: 56px; /* altezza ridotta su mobile */
+    --h-header-nav: 48px;
+}
